@@ -1,1 +1,1 @@
-# mamaass-mintaa-maaf-sayaaaangg.github.io
+# mamaass-mintaa-maaf-sayaaaangg
